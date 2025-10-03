@@ -6,7 +6,7 @@ class Guitar implements playable
 {
     @Override
     public void playmusic() {
-        System.out.println("play Guitar");
+        System.out.println("play a Guitar");
     }
 
 }
